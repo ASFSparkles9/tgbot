@@ -1,0 +1,55 @@
+{
+  "ORD-5166672535-1762339249": {
+    "user_id": 5166672535,
+    "plan_code": "month",
+    "amount": 5.0,
+    "currency": "USD",
+    "status": "created",
+    "created_at": "2025-11-05T13:40:49.161088",
+    "attachments": []
+  },
+  "ORD-5166672535-1762339426": {
+    "user_id": 5166672535,
+    "plan_code": "month",
+    "amount": 5.0,
+    "currency": "USD",
+    "status": "created",
+    "created_at": "2025-11-05T13:43:46.025465",
+    "attachments": []
+  },
+  "ORD-5166672535-1762339590": {
+    "user_id": 5166672535,
+    "plan_code": "month",
+    "amount": 100.0,
+    "currency": "RUB",
+    "status": "created",
+    "created_at": "2025-11-05T13:46:30.175676",
+    "attachments": []
+  },
+  "ORD-5166672535-1762339909": {
+    "user_id": 5166672535,
+    "plan_code": "month",
+    "amount": 100.0,
+    "currency": "RUB",
+    "status": "created",
+    "created_at": "2025-11-05T13:51:49.085476",
+    "attachments": []
+  },
+  "ORD-5166672535-1762359061": {
+    "user_id": 5166672535,
+    "plan_code": "month",
+    "amount": 100.0,
+    "currency": "RUB",
+    "status": "approved",
+    "created_at": "2025-11-05T19:11:01.206632",
+    "attachments": [],
+    "notes": [
+      {
+        "text": "Сообщение об оплате от 5166672535",
+        "ts": "2025-11-05T19:11:26.691585"
+      }
+    ],
+    "updated_at": "2025-11-05T19:11:35.259304"
+  }
+
+
